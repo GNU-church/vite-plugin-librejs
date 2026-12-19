@@ -1,0 +1,58 @@
+{
+  "name": "@gnu-church/vite-plugin-librejs",
+  "version": "1.0.0",
+  "description": "Vite plugin that makes bundled web applications 100% compliant with GNU LibreJS.",
+  "license": "GPL-3.0-or-later",
+  "type": "module",
+  "files": [
+    "dist",
+    "README.md",
+    "LICENSE"
+  ],
+  "main": "./dist/index.cjs",
+  "module": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "publishConfig": {
+    "access": "public"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/GNU-church/vite-plugin-librejs.git"
+  },
+  "homepage": "https://github.com/GNU-church/vite-plugin-librejs#readme",
+  "bugs": {
+    "url": "https://github.com/GNU-church/vite-plugin-librejs/issues"
+  },
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js",
+      "require": "./dist/index.cjs"
+    }
+  },
+  "scripts": {
+    "build": "tsup",
+    "typecheck": "tsc --noEmit",
+    "test": "vitest run",
+    "prepublishOnly": "npm run build"
+  },
+  "dependencies": {},
+  "peerDependencies": {
+    "vite": ">=5.0.0"
+  },
+  "devDependencies": {
+    "@types/node": "^24.0.0",
+    "tsup": "^9.0.0",
+    "typescript": "^5.9.0",
+    "vite": "^8.0.0",
+    "vitest": "^5.0.0"
+  },
+  "keywords": [
+    "vite",
+    "vite-plugin",
+    "librejs",
+    "gnu",
+    "free-software",
+    "license"
+  ]
+}
